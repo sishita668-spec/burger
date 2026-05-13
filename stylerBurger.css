@@ -1,0 +1,156 @@
+body
+{
+    margin: 0;
+    /* font-family: "Times New Roman", Georgia, Serif; */
+     font-size: 15px;
+    letter-spacing: 4px;
+}
+
+body {font-family: "Times New Roman", Georgia, Serif;}
+h1, h2, h3, h4, h5, h6 ,a ,p{
+  font-family: "Playfair Display";
+  /* letter-spacing: 5px; */
+}
+a{
+    text-decoration: none;
+    color: black !important;
+}
+.Nav_bar{ 
+    align-items: center;
+    display: flex;
+    padding: 5px 10px;
+    justify-content: space-between;
+    background: #fff;
+    word-spacing: 4px;
+    position: fixed;
+    width: 100%;
+    z-index: 1;
+    box-shadow: 0 2px 5px 0 rgba(0, 0, 0, 0.16), 0 2px 10px 0 rgba(0, 0, 0, 0.12);
+} 
+
+.nav01{
+    width: auto;
+    float: left;
+    padding: 8px 16px;
+}
+.nav02{
+    width: auto;
+    float: right;
+}
+
+.imgburger{
+    max-width: 100%;
+    height: auto;
+}
+
+.thirddiv
+{
+    max-width: 70%;
+    margin-left: auto;
+    margin-right: auto;
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+.img2
+{
+    height: 640px;
+    max-width: 95%;
+    border-radius: 4px;
+}
+.pd
+{
+    padding: 20px 10px;
+}
+
+.z{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    line-height: 1.5;
+    margin: 12px 0px;
+}
+.zz
+{
+    font-size: 20px;
+    line-height: 2.5;
+}
+.zy
+{
+    font-size: 15px;
+}
+.c{
+    text-align: center;
+}
+.o
+{
+    letter-spacing: 0;
+    font-size: 19px;
+    font-size: 18px !important;
+    padding: 0px 8px;
+}
+.ffade
+{
+
+    color: #757575 !important;
+}
+.ltr0
+{
+    letter-spacing: 0;
+}
+
+.picmnu
+{
+  /*  height: 82%; */
+
+    width: 100%;
+    border-radius: 4px;
+}
+
+.txtin
+{
+    color: grey;   
+}
+
+hr{
+    max-width: 70%;
+    display: flex;
+    align-items: center;
+}
+.clr
+{
+    color: #607d8b !important;
+    font-weight: bolder;
+}
+.mrgin
+{
+    margin: 10px 0;
+}
+
+
+.formm{
+    padding-bottom: 16px !important;
+    padding-top: 16px !important;
+    max-width: 100%;
+    width: 100%;
+
+
+    padding: 8px;
+    display: block;
+    border: none;
+    border-bottom: 1px solid #ccc;
+    width: 100%;
+}
+
+.frmbtn
+{
+    margin-top: 2px;
+    padding: 10px 15px;
+    display: block;
+    border: none;
+    width: auto;
+    border-radius: 5px;
+    background-color: #f1f1f1 !important
+}
+.stt button{
+    margin: 20px 0;
+}
